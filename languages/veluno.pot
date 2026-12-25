@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-25T20:09:41+00:00\n"
-"Project-Id-Version: Veluno – Online-Terminbuchung 1.0.1\n"
+"POT-Creation-Date: 2026-12-25T21:08:28+00:00\n"
+"Project-Id-Version: Veluno – Online-Terminbuchung 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/veluno\n"
 "X-Domain: veluno\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -43,8 +43,8 @@ msgid "Veluno: this website is not connected yet. Connect it under Settings → 
 msgstr ""
 
 #: includes/class-veluno-embed.php:150
-#: blocks/booking/index.js:101
-#: blocks/booking/index.js:170
+#: blocks/booking/index.js:206
+#: blocks/booking/index.js:275
 msgid "Book an appointment"
 msgstr ""
 
@@ -153,7 +153,7 @@ msgid "Add the block \"Veluno Booking\" to a page, or use a shortcode. Without a
 msgstr ""
 
 #: includes/class-veluno-settings.php:359
-#: blocks/booking/index.js:158
+#: blocks/booking/index.js:263
 msgid "Offer"
 msgstr ""
 
@@ -162,8 +162,8 @@ msgid "Shortcode"
 msgstr ""
 
 #: includes/class-veluno-settings.php:362
-#: blocks/booking/index.js:102
-#: blocks/booking/index.js:198
+#: blocks/booking/index.js:207
+#: blocks/booking/index.js:303
 msgid "All offers"
 msgstr ""
 
@@ -192,71 +192,71 @@ msgstr ""
 msgid "Removes the connection and all settings of this plugin from WordPress. Blocks and shortcodes then show nothing. In Veluno this website stays on the list of allowed websites until you remove it there under \"Embed\"."
 msgstr ""
 
-#: blocks/booking/index.js:110
+#: blocks/booking/index.js:215
 msgid "Chosen offer (not bookable at the moment)"
 msgstr ""
 
-#: blocks/booking/index.js:123
+#: blocks/booking/index.js:228
 msgid "This website is not connected to Veluno yet."
 msgstr ""
 
-#: blocks/booking/index.js:125
+#: blocks/booking/index.js:230
 msgid "Connect under Settings → Veluno"
 msgstr ""
 
-#: blocks/booking/index.js:127
+#: blocks/booking/index.js:232
 msgid "This website is not connected to Veluno yet. An administrator can connect it under Settings → Veluno."
 msgstr ""
 
-#: blocks/booking/index.js:131
+#: blocks/booking/index.js:236
 msgid "Veluno does not know the connected provider any more. An administrator can connect again under Settings → Veluno."
 msgstr ""
 
-#: blocks/booking/index.js:133
+#: blocks/booking/index.js:238
 msgid "The list of offers could not be read just now. The block works all the same."
 msgstr ""
 
-#: blocks/booking/index.js:135
+#: blocks/booking/index.js:240
 msgid "Your Veluno plan does not include embedding: visitors see a button that leads to your booking page at Veluno."
 msgstr ""
 
-#: blocks/booking/index.js:143
+#: blocks/booking/index.js:248
 msgid "Booking"
 msgstr ""
 
-#: blocks/booking/index.js:145
+#: blocks/booking/index.js:250
 msgid "Display"
 msgstr ""
 
-#: blocks/booking/index.js:148
+#: blocks/booking/index.js:253
 msgid "Embedded in the page"
 msgstr ""
 
-#: blocks/booking/index.js:149
+#: blocks/booking/index.js:254
 msgid "Button that opens the booking"
 msgstr ""
 
-#: blocks/booking/index.js:168
+#: blocks/booking/index.js:273
 msgid "Text on the button"
 msgstr ""
 
-#: blocks/booking/index.js:168
+#: blocks/booking/index.js:273
 msgid "Title of the frame (for screen readers)"
 msgstr ""
 
-#: blocks/booking/index.js:181
+#: blocks/booking/index.js:286
 msgid "Accent colour"
 msgstr ""
 
-#: blocks/booking/index.js:182
+#: blocks/booking/index.js:287
 msgid "Without a choice the default colour from Settings → Veluno applies."
 msgstr ""
 
-#: blocks/booking/index.js:198
+#: blocks/booking/index.js:303
 msgid "Chosen offer"
 msgstr ""
 
-#: blocks/booking/index.js:241
+#: blocks/booking/index.js:346
 msgid "The booking appears here on the published page."
 msgstr ""
 

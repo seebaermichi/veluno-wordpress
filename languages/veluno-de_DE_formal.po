@@ -6,10 +6,10 @@ msgstr ""
 "Language-Team: German\n"
 "Last-Translator: Veluno\n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-25T20:09:41+00:00\n"
+"PO-Revision-Date: 2026-12-25T21:08:29+00:00\n"
 "POT-Creation-Date: 2026-12-25T13:30:42+00:00\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Project-Id-Version: Veluno – Online-Terminbuchung 1.0.1\n"
+"Project-Id-Version: Veluno – Online-Terminbuchung 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/veluno-wordpress\n"
 "X-Domain: veluno\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -43,8 +43,8 @@ msgid "Veluno: this website is not connected yet. Connect it under Settings → 
 msgstr "Veluno: Diese Website ist noch nicht verbunden. Das Verbinden geht unter Einstellungen → Veluno. Diesen Hinweis sehen nur Administratoren."
 
 #: includes/class-veluno-embed.php:150
-#: blocks/booking/index.js:101
-#: blocks/booking/index.js:170
+#: blocks/booking/index.js:206
+#: blocks/booking/index.js:275
 msgid "Book an appointment"
 msgstr "Termin buchen"
 
@@ -153,7 +153,7 @@ msgid "Add the block \"Veluno Booking\" to a page, or use a shortcode. Without a
 msgstr "Den Block „Veluno Buchung“ in eine Seite einfügen oder einen Shortcode verwenden. Ohne Angebot beginnt die Buchung mit der Auswahl aller Angebote."
 
 #: includes/class-veluno-settings.php:359
-#: blocks/booking/index.js:158
+#: blocks/booking/index.js:263
 msgid "Offer"
 msgstr "Angebot"
 
@@ -162,8 +162,8 @@ msgid "Shortcode"
 msgstr "Shortcode"
 
 #: includes/class-veluno-settings.php:362
-#: blocks/booking/index.js:102
-#: blocks/booking/index.js:198
+#: blocks/booking/index.js:207
+#: blocks/booking/index.js:303
 msgid "All offers"
 msgstr "Alle Angebote"
 
@@ -192,71 +192,71 @@ msgstr "Trennen"
 msgid "Removes the connection and all settings of this plugin from WordPress. Blocks and shortcodes then show nothing. In Veluno this website stays on the list of allowed websites until you remove it there under \"Embed\"."
 msgstr "Entfernt die Verbindung und alle Einstellungen dieses Plugins aus WordPress. Blöcke und Shortcodes zeigen danach nichts. In Veluno bleibt diese Website unter „Einbinden“ auf der Liste der erlaubten Websites, bis sie dort entfernt wird."
 
-#: blocks/booking/index.js:110
+#: blocks/booking/index.js:215
 msgid "Chosen offer (not bookable at the moment)"
 msgstr "Gewähltes Angebot (zurzeit nicht buchbar)"
 
-#: blocks/booking/index.js:123
+#: blocks/booking/index.js:228
 msgid "This website is not connected to Veluno yet."
 msgstr "Diese Website ist noch nicht mit Veluno verbunden."
 
-#: blocks/booking/index.js:125
+#: blocks/booking/index.js:230
 msgid "Connect under Settings → Veluno"
 msgstr "Verbinden unter Einstellungen → Veluno"
 
-#: blocks/booking/index.js:127
+#: blocks/booking/index.js:232
 msgid "This website is not connected to Veluno yet. An administrator can connect it under Settings → Veluno."
 msgstr "Diese Website ist noch nicht mit Veluno verbunden. Verbinden kann sie ein Administrator unter Einstellungen → Veluno."
 
-#: blocks/booking/index.js:131
+#: blocks/booking/index.js:236
 msgid "Veluno does not know the connected provider any more. An administrator can connect again under Settings → Veluno."
 msgstr "Veluno kennt den verbundenen Betrieb nicht mehr. Neu verbinden kann ein Administrator unter Einstellungen → Veluno."
 
-#: blocks/booking/index.js:133
+#: blocks/booking/index.js:238
 msgid "The list of offers could not be read just now. The block works all the same."
 msgstr "Die Liste der Angebote ließ sich gerade nicht lesen. Der Block funktioniert trotzdem."
 
-#: blocks/booking/index.js:135
+#: blocks/booking/index.js:240
 msgid "Your Veluno plan does not include embedding: visitors see a button that leads to your booking page at Veluno."
 msgstr "Im aktuellen Tarif von Veluno ist das Einbinden nicht enthalten: Besucher sehen einen Knopf, der zur Buchungsseite bei Veluno führt."
 
-#: blocks/booking/index.js:143
+#: blocks/booking/index.js:248
 msgid "Booking"
 msgstr "Buchung"
 
-#: blocks/booking/index.js:145
+#: blocks/booking/index.js:250
 msgid "Display"
 msgstr "Darstellung"
 
-#: blocks/booking/index.js:148
+#: blocks/booking/index.js:253
 msgid "Embedded in the page"
 msgstr "In die Seite eingebettet"
 
-#: blocks/booking/index.js:149
+#: blocks/booking/index.js:254
 msgid "Button that opens the booking"
 msgstr "Knopf, der die Buchung öffnet"
 
-#: blocks/booking/index.js:168
+#: blocks/booking/index.js:273
 msgid "Text on the button"
 msgstr "Beschriftung des Knopfs"
 
-#: blocks/booking/index.js:168
+#: blocks/booking/index.js:273
 msgid "Title of the frame (for screen readers)"
 msgstr "Titel des Rahmens (für Screenreader)"
 
-#: blocks/booking/index.js:181
+#: blocks/booking/index.js:286
 msgid "Accent colour"
 msgstr "Akzentfarbe"
 
-#: blocks/booking/index.js:182
+#: blocks/booking/index.js:287
 msgid "Without a choice the default colour from Settings → Veluno applies."
 msgstr "Ohne Auswahl gilt die Standardfarbe aus Einstellungen → Veluno."
 
-#: blocks/booking/index.js:198
+#: blocks/booking/index.js:303
 msgid "Chosen offer"
 msgstr "Gewähltes Angebot"
 
-#: blocks/booking/index.js:241
+#: blocks/booking/index.js:346
 msgid "The booking appears here on the published page."
 msgstr "Auf der veröffentlichten Seite erscheint hier die Buchung."
 

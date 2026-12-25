@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Veluno – Online-Terminbuchung
  * Description:       Shows the online booking of your Veluno account on your website: as a block or shortcode, embedded in the page or behind a button.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.8
  * Requires PHP:      7.4
  * Author:            Veluno
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'VELUNO_VERSION', '1.0.1' );
+define( 'VELUNO_VERSION', '1.0.2' );
 define( 'VELUNO_PLUGIN_FILE', __FILE__ );
 define( 'VELUNO_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 

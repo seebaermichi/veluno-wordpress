@@ -12,6 +12,7 @@
 	var el = wp.element.createElement;
 	var useState = wp.element.useState;
 	var useEffect = wp.element.useEffect;
+	var useRef = wp.element.useRef;
 	var __ = wp.i18n.__;
 	var InspectorControls = wp.blockEditor.InspectorControls;
 	var useBlockProps = wp.blockEditor.useBlockProps;
@@ -24,19 +25,120 @@
 
 	var editor = window.velunoEditor || {};
 	var VELUNO_COLOR = '#C9391F';
-	var request = null;
+	var OFFERS = { path: '/veluno/v1/offers' };
+
+	// Shared by all blocks of the page.
+	var request = null; // The promise of the last answer.
+	var answer = null; // The last answer itself.
+	var asking = false; // Whether askAgain() is waiting for an answer.
+	var away = false; // Whether the user has left the editor for another tab or window.
+	var subscribers = []; // One function per block, called with a new answer.
 
 	/** One request for all blocks of the page. */
 	function loadOffers() {
 		if ( ! request ) {
-			request = wp.apiFetch( { path: '/veluno/v1/offers' } ).catch( function () {
-				request = null;
+			request = wp
+				.apiFetch( OFFERS )
+				.catch( function () {
+					request = null;
 
-				return { connected: true, status: 'unreachable', name: '', embedding: true, offers: [] };
-			} );
+					return { connected: true, status: 'unreachable', name: '', embedding: true, offers: [] };
+				} )
+				.then( function ( result ) {
+					answer = result;
+
+					return result;
+				} );
 		}
 
 		return request;
+	}
+
+	/**
+	 * Asks once more while the website is not connected, and tells all blocks.
+	 * When that fails, the last answer stays, and the next return asks again.
+	 */
+	function askAgain() {
+		if ( asking || ! answer || answer.connected ) {
+			return;
+		}
+
+		asking = true;
+		wp.apiFetch( OFFERS )
+			.then( function ( result ) {
+				answer = result;
+				request = Promise.resolve( result );
+				subscribers.forEach( function ( subscriber ) {
+					subscriber( result );
+				} );
+			} )
+			.catch( function () {} )
+			.then( function () {
+				asking = false;
+			} );
+	}
+
+	/** The focus also moves between canvas and sidebar; only leaving both counts. */
+	function onBlur() {
+		window.setTimeout( function () {
+			away = away || ! document.hasFocus();
+		}, 0 );
+	}
+
+	/** Asks when the user comes back, not each time the focus moves within the editor. */
+	function onReturn() {
+		if ( away ) {
+			// Visible again but without the focus: the focus is still to come.
+			away = ! document.hasFocus();
+			askAgain();
+		}
+	}
+
+	function onVisibilityChange() {
+		if ( document.visibilityState === 'hidden' ) {
+			away = true;
+		} else {
+			onReturn();
+		}
+	}
+
+	/**
+	 * Keeps one block up to date until the returned function is called.
+	 *
+	 * @param {Function} subscriber   Called with each new answer.
+	 * @param {Window}   canvasWindow The window the block sits in. The canvas is a frame
+	 *                                of its own, and its focus is not reported outside.
+	 */
+	function subscribe( subscriber, canvasWindow ) {
+		var windows = canvasWindow === window ? [ window ] : [ window, canvasWindow ];
+
+		// Own functions per block, so that removing one block leaves the others listening.
+		var blur = onBlur.bind( null );
+		var focus = onReturn.bind( null );
+		var visibilityChange = onVisibilityChange.bind( null );
+
+		subscribers.push( subscriber );
+		windows.forEach( function ( target ) {
+			target.addEventListener( 'blur', blur );
+			target.addEventListener( 'focus', focus );
+		} );
+		document.addEventListener( 'visibilitychange', visibilityChange );
+
+		return function () {
+			subscribers = subscribers.filter( function ( other ) {
+				return other !== subscriber;
+			} );
+			windows.forEach( function ( target ) {
+				target.removeEventListener( 'blur', blur );
+				target.removeEventListener( 'focus', focus );
+			} );
+			document.removeEventListener( 'visibilitychange', visibilityChange );
+
+			// Without a block nobody notices a return: the next block asks afresh.
+			if ( ! subscribers.length && answer && ! answer.connected ) {
+				request = null;
+			}
+		};
 	}
 
 	function isColor( value ) {
@@ -78,9 +180,11 @@
 		var state = useState( null );
 		var data = state[ 0 ];
 		var setData = state[ 1 ];
+		var element = useRef( null );
 
 		useEffect( function () {
 			var active = true;
+			var unsubscribe = subscribe( setData, element.current ? element.current.ownerDocument.defaultView : window );
 
 			loadOffers().then( function ( result ) {
 				if ( active ) {
@@ -90,6 +194,7 @@
 
 			return function () {
 				active = false;
+				unsubscribe();
 			};
 		}, [] );
 
@@ -241,7 +346,7 @@
 						el( 'span', { style: { color: '#757575' } }, __( 'The booking appears here on the published page.', 'veluno' ) )
 				  );
 
-		return el.apply( null, [ 'div', useBlockProps(), controls ].concat( hints, [ preview ] ) );
+		return el.apply( null, [ 'div', useBlockProps( { ref: element } ), controls ].concat( hints, [ preview ] ) );
 	}
 
 	wp.blocks.registerBlockType( 'veluno/booking', {

@@ -3,7 +3,7 @@ Contributors: vorgio
 Tags: booking, appointments, scheduling, calendar, terminbuchung
 Requires at least: 6.8
 Tested up to: 7.2
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -83,6 +83,9 @@ Veluno's privacy policy: [https://veluno.app/data-protection](https://veluno.app
 4. The booking embedded in a page.
 
 == Changelog ==
+
+= 1.0.2 =
+* The block notices by itself when the website has been connected to Veluno in another tab; the editor no longer has to be reloaded.
 
 = 1.0.1 =
 * WordPress 6.8 is now the minimum.
