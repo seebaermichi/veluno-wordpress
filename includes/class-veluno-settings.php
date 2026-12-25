@@ -299,7 +299,7 @@ final class Veluno_Settings {
 		echo esc_html(
 			sprintf(
 				/* translators: 1: address of this website, 2: address of the Veluno server. */
-				__( 'Your browser opens %2$s and passes on the address of this website (%1$s). Nothing else is sent.', 'veluno' ),
+				__( 'Your browser opens %2$s and passes on the address of this website (%1$s), the address of this page for the way back, and a random one-time value that protects it.', 'veluno' ),
 				Veluno_Connection::site_origin(),
 				Veluno_Connection::server()
 			)

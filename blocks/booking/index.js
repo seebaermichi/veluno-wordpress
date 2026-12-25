@@ -62,6 +62,16 @@
 		return el( Notice, { status: status, isDismissible: false }, text );
 	}
 
+	/**
+	 * Opens Settings → Veluno in a new tab, so the page being edited stays as it is.
+	 * The block sits in the editor's frame, where a plain link either does nothing
+	 * (WordPress 6.8) or loads the settings in place of the page (7.2).
+	 */
+	function openSettings( event ) {
+		event.preventDefault();
+		window.open( editor.settingsUrl, '_blank', 'noopener' );
+	}
+
 	function Edit( props ) {
 		var attributes = props.attributes;
 		var setAttributes = props.setAttributes;
@@ -112,7 +122,7 @@
 								null,
 								__( 'This website is not connected to Veluno yet.', 'veluno' ),
 								' ',
-								el( 'a', { href: editor.settingsUrl }, __( 'Connect under Settings → Veluno', 'veluno' ) )
+								el( 'a', { href: editor.settingsUrl, onClick: openSettings }, __( 'Connect under Settings → Veluno', 'veluno' ) )
 						  )
 						: __( 'This website is not connected to Veluno yet. An administrator can connect it under Settings → Veluno.', 'veluno' )
 				)
@@ -141,6 +151,7 @@
 					onChange: function ( mode ) {
 						setAttributes( { mode: mode } );
 					},
+					__next40pxDefaultSize: true,
 					__nextHasNoMarginBottom: true,
 				} ),
 				el( SelectControl, {
@@ -150,6 +161,7 @@
 					onChange: function ( offer ) {
 						setAttributes( { offer: offer } );
 					},
+					__next40pxDefaultSize: true,
 					__nextHasNoMarginBottom: true,
 				} ),
 				el( TextControl, {
@@ -159,6 +171,7 @@
 					onChange: function ( text ) {
 						setAttributes( { text: text } );
 					},
+					__next40pxDefaultSize: true,
 					__nextHasNoMarginBottom: true,
 				} ),
 				el(

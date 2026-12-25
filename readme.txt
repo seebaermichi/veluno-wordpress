@@ -3,7 +3,7 @@ Contributors: vorgio
 Tags: booking, appointments, scheduling, calendar, terminbuchung
 Requires at least: 6.8
 Tested up to: 7.2
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -46,7 +46,7 @@ Yes. The plugin shows the booking of your Veluno account; the offers, times and 
 
 = What does "Connect to Veluno" do? =
 
-It opens Veluno in your browser and passes on the address of your website. After you confirm, Veluno puts your website on the list of websites that may show your booking and sends you back with the ID of your provider. That ID is public and is all the plugin stores; there is no password, key or token.
+It opens Veluno in your browser and passes on the address of your website, the address of the settings page to return to and a random one-time value that protects the way back. After you confirm, Veluno puts your website on the list of websites that may show your booking and sends you back with the ID of your provider. That ID is public and is all the plugin stores; there is no password, key or token.
 
 = The page shows a button to Veluno instead of the booking. Why? =
 
@@ -83,6 +83,12 @@ Veluno's privacy policy: [https://veluno.app/data-protection](https://veluno.app
 4. The booking embedded in a page.
 
 == Changelog ==
+
+= 1.0.1 =
+* WordPress 6.8 is now the minimum.
+* The translations are loaded by WordPress itself; the plugin no longer does it.
+* The suggested text for the privacy policy and the note under "Connect to Veluno" say more precisely what is passed on to Veluno, and when.
+* The link in the block that leads to Settings → Veluno works: it opens the settings in a new tab.
 
 = 1.0.0 =
 * First version: connect to Veluno, block "Veluno Booking", shortcode `[veluno]`, suggested text for the privacy policy.

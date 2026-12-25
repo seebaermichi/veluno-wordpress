@@ -6,10 +6,10 @@ msgstr ""
 "Language-Team: German\n"
 "Last-Translator: Veluno\n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-25T19:27:55+00:00\n"
+"PO-Revision-Date: 2026-12-25T20:09:41+00:00\n"
 "POT-Creation-Date: 2026-12-25T13:30:42+00:00\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"Project-Id-Version: Veluno – Online-Terminbuchung 1.0.0\n"
+"Project-Id-Version: Veluno – Online-Terminbuchung 1.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/veluno-wordpress\n"
 "X-Domain: veluno\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -43,8 +43,8 @@ msgid "Veluno: this website is not connected yet. Connect it under Settings → 
 msgstr "Veluno: Diese Website ist noch nicht verbunden. Das Verbinden geht unter Einstellungen → Veluno. Diesen Hinweis sehen nur Administratoren."
 
 #: includes/class-veluno-embed.php:150
-#: blocks/booking/index.js:91
-#: blocks/booking/index.js:158
+#: blocks/booking/index.js:101
+#: blocks/booking/index.js:170
 msgid "Book an appointment"
 msgstr "Termin buchen"
 
@@ -105,8 +105,8 @@ msgstr "Mit Veluno verbinden"
 #. translators: 1: address of this website, 2: address of the Veluno server.
 #: includes/class-veluno-settings.php:302
 #, php-format
-msgid "Your browser opens %2$s and passes on the address of this website (%1$s). Nothing else is sent."
-msgstr "Der Browser öffnet %2$s und gibt die Adresse dieser Website weiter (%1$s). Sonst wird nichts übertragen."
+msgid "Your browser opens %2$s and passes on the address of this website (%1$s), the address of this page for the way back, and a random one-time value that protects it."
+msgstr "Der Browser öffnet %2$s und gibt die Adresse dieser Website weiter (%1$s), dazu die Adresse dieser Seite für den Rückweg und einen zufälligen Einmalwert, der ihn absichert."
 
 #. translators: %s: link to veluno.app.
 #: includes/class-veluno-settings.php:310
@@ -153,7 +153,7 @@ msgid "Add the block \"Veluno Booking\" to a page, or use a shortcode. Without a
 msgstr "Den Block „Veluno Buchung“ in eine Seite einfügen oder einen Shortcode verwenden. Ohne Angebot beginnt die Buchung mit der Auswahl aller Angebote."
 
 #: includes/class-veluno-settings.php:359
-#: blocks/booking/index.js:147
+#: blocks/booking/index.js:158
 msgid "Offer"
 msgstr "Angebot"
 
@@ -162,8 +162,8 @@ msgid "Shortcode"
 msgstr "Shortcode"
 
 #: includes/class-veluno-settings.php:362
-#: blocks/booking/index.js:92
-#: blocks/booking/index.js:185
+#: blocks/booking/index.js:102
+#: blocks/booking/index.js:198
 msgid "All offers"
 msgstr "Alle Angebote"
 
@@ -192,71 +192,71 @@ msgstr "Trennen"
 msgid "Removes the connection and all settings of this plugin from WordPress. Blocks and shortcodes then show nothing. In Veluno this website stays on the list of allowed websites until you remove it there under \"Embed\"."
 msgstr "Entfernt die Verbindung und alle Einstellungen dieses Plugins aus WordPress. Blöcke und Shortcodes zeigen danach nichts. In Veluno bleibt diese Website unter „Einbinden“ auf der Liste der erlaubten Websites, bis sie dort entfernt wird."
 
-#: blocks/booking/index.js:100
+#: blocks/booking/index.js:110
 msgid "Chosen offer (not bookable at the moment)"
 msgstr "Gewähltes Angebot (zurzeit nicht buchbar)"
 
-#: blocks/booking/index.js:113
+#: blocks/booking/index.js:123
 msgid "This website is not connected to Veluno yet."
 msgstr "Diese Website ist noch nicht mit Veluno verbunden."
 
-#: blocks/booking/index.js:115
+#: blocks/booking/index.js:125
 msgid "Connect under Settings → Veluno"
 msgstr "Verbinden unter Einstellungen → Veluno"
 
-#: blocks/booking/index.js:117
+#: blocks/booking/index.js:127
 msgid "This website is not connected to Veluno yet. An administrator can connect it under Settings → Veluno."
 msgstr "Diese Website ist noch nicht mit Veluno verbunden. Verbinden kann sie ein Administrator unter Einstellungen → Veluno."
 
-#: blocks/booking/index.js:121
+#: blocks/booking/index.js:131
 msgid "Veluno does not know the connected provider any more. An administrator can connect again under Settings → Veluno."
 msgstr "Veluno kennt den verbundenen Betrieb nicht mehr. Neu verbinden kann ein Administrator unter Einstellungen → Veluno."
 
-#: blocks/booking/index.js:123
+#: blocks/booking/index.js:133
 msgid "The list of offers could not be read just now. The block works all the same."
 msgstr "Die Liste der Angebote ließ sich gerade nicht lesen. Der Block funktioniert trotzdem."
 
-#: blocks/booking/index.js:125
+#: blocks/booking/index.js:135
 msgid "Your Veluno plan does not include embedding: visitors see a button that leads to your booking page at Veluno."
 msgstr "Im aktuellen Tarif von Veluno ist das Einbinden nicht enthalten: Besucher sehen einen Knopf, der zur Buchungsseite bei Veluno führt."
 
-#: blocks/booking/index.js:133
+#: blocks/booking/index.js:143
 msgid "Booking"
 msgstr "Buchung"
 
-#: blocks/booking/index.js:135
+#: blocks/booking/index.js:145
 msgid "Display"
 msgstr "Darstellung"
 
-#: blocks/booking/index.js:138
+#: blocks/booking/index.js:148
 msgid "Embedded in the page"
 msgstr "In die Seite eingebettet"
 
-#: blocks/booking/index.js:139
+#: blocks/booking/index.js:149
 msgid "Button that opens the booking"
 msgstr "Knopf, der die Buchung öffnet"
 
-#: blocks/booking/index.js:156
+#: blocks/booking/index.js:168
 msgid "Text on the button"
 msgstr "Beschriftung des Knopfs"
 
-#: blocks/booking/index.js:156
+#: blocks/booking/index.js:168
 msgid "Title of the frame (for screen readers)"
 msgstr "Titel des Rahmens (für Screenreader)"
 
-#: blocks/booking/index.js:168
+#: blocks/booking/index.js:181
 msgid "Accent colour"
 msgstr "Akzentfarbe"
 
-#: blocks/booking/index.js:169
+#: blocks/booking/index.js:182
 msgid "Without a choice the default colour from Settings → Veluno applies."
 msgstr "Ohne Auswahl gilt die Standardfarbe aus Einstellungen → Veluno."
 
-#: blocks/booking/index.js:185
+#: blocks/booking/index.js:198
 msgid "Chosen offer"
 msgstr "Gewähltes Angebot"
 
-#: blocks/booking/index.js:228
+#: blocks/booking/index.js:241
 msgid "The booking appears here on the published page."
 msgstr "Auf der veröffentlichten Seite erscheint hier die Buchung."
 
