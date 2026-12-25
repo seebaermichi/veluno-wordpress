@@ -1,7 +1,7 @@
 === Veluno – Online-Terminbuchung ===
 Contributors: vorgio
 Tags: booking, appointments, scheduling, calendar, terminbuchung
-Requires at least: 6.3
+Requires at least: 6.8
 Tested up to: 7.2
 Stable tag: 1.0.0
 Requires PHP: 7.4

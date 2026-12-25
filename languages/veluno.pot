@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-25T13:34:36+00:00\n"
+"POT-Creation-Date: 2026-12-25T19:27:55+00:00\n"
 "Project-Id-Version: Veluno – Online-Terminbuchung 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/veluno\n"
 "X-Domain: veluno\n"
@@ -19,25 +19,23 @@ msgstr ""
 msgid "Veluno – Online-Terminbuchung"
 msgstr ""
 
-#. Plugin URI of the plugin
-#. Author URI of the plugin
-#: veluno.php:4
-#: veluno.php:10
-msgid "https://veluno.app/"
-msgstr ""
-
 #. Description of the plugin
-#: veluno.php:5
+#: veluno.php:4
 msgid "Shows the online booking of your Veluno account on your website: as a block or shortcode, embedded in the page or behind a button."
 msgstr ""
 
 #. Author of the plugin
-#: veluno.php:9
+#: veluno.php:8
 #: includes/class-veluno-privacy.php:41
 #: includes/class-veluno-settings.php:53
 #: includes/class-veluno-settings.php:54
 #: includes/class-veluno-settings.php:267
 msgid "Veluno"
+msgstr ""
+
+#. Author URI of the plugin
+#: veluno.php:9
+msgid "https://veluno.app/"
 msgstr ""
 
 #: includes/class-veluno-embed.php:137
@@ -63,7 +61,7 @@ msgid "Suggested text:"
 msgstr ""
 
 #: includes/class-veluno-privacy.php:38
-msgid "For booking appointments online we use the service Veluno (https://veluno.app). The booking is shown in a frame that your browser loads from veluno.app as soon as it comes into view; where we show a button instead, the frame is loaded only after you click the button. When the frame is loaded, Veluno receives your IP address, the address of the page you are on and technical data of your browser. No cookie is set while you choose an offer, a day and a time. Only when you go on to enter your details does Veluno set a cookie that is technically necessary for the booking form. The details you enter (such as name, email address and what you book) are processed by Veluno on our behalf in order to make and manage your booking. Further information: https://veluno.app/data-protection"
+msgid "For booking appointments online we use the service Veluno (https://veluno.app). The booking is shown in a frame that your browser loads from veluno.app as soon as it comes near the visible part of the page; where we show a button instead, the frame is loaded only after you click the button. When the frame is loaded, Veluno receives your IP address, the address of our website and technical data of your browser. No cookie is set while you choose an offer, a day and a time. Only when you go on to enter your details does Veluno set a cookie that is technically necessary for the booking form. The details you enter (such as name, email address and what you book) are processed by Veluno on our behalf in order to make and manage your booking. Further information: https://veluno.app/data-protection"
 msgstr ""
 
 #: includes/class-veluno-settings.php:72

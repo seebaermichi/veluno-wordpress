@@ -8,7 +8,7 @@ What users read is in [`readme.txt`](readme.txt). This file is for working on th
 
 | Path | What |
 |---|---|
-| `veluno.php` | header, constants, loads the classes and the bundled translation |
+| `veluno.php` | header, constants, loads the classes |
 | `includes/class-veluno-connection.php` | the three options, the server address, the one-time value of "Connect" |
 | `includes/class-veluno-settings.php` | Settings → Veluno: connect, state, default colour, disconnect |
 | `includes/class-veluno-offers.php` | list of offers from Veluno (cached), REST route `veluno/v1/offers` |
@@ -21,7 +21,7 @@ What users read is in [`readme.txt`](readme.txt). This file is for working on th
 | `.wordpress-org/` | icon, banners, screenshots for the directory (not part of the plugin) |
 | `bin/`, `tools/` | scripts (not part of the plugin) |
 
-There is no build step and no dependency: the files in the repository are the files that run. PHP 7.4 and WordPress 6.3 are the minimum, so no newer syntax.
+There is no build step and no dependency: the files in the repository are the files that run. PHP 7.4 and WordPress 6.8 are the minimum, so no newer syntax.
 
 ## The contract with Veluno
 
