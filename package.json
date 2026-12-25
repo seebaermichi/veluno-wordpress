@@ -1,0 +1,10 @@
+{
+    "name": "veluno-wordpress-tools",
+    "private": true,
+    "description": "Tools for the directory assets of the Veluno plugin. The plugin itself has no build step and no dependencies.",
+    "license": "GPL-2.0-or-later",
+    "type": "module",
+    "devDependencies": {
+        "@playwright/test": "^1.66.1"
+    }
+}

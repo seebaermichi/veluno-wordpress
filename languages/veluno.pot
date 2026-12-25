@@ -1,0 +1,288 @@
+# Copyright (C) 2026 Veluno
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-25T13:34:36+00:00\n"
+"Project-Id-Version: Veluno – Online-Terminbuchung 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/veluno\n"
+"X-Domain: veluno\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: veluno.php:3
+msgid "Veluno – Online-Terminbuchung"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: veluno.php:4
+#: veluno.php:10
+msgid "https://veluno.app/"
+msgstr ""
+
+#. Description of the plugin
+#: veluno.php:5
+msgid "Shows the online booking of your Veluno account on your website: as a block or shortcode, embedded in the page or behind a button."
+msgstr ""
+
+#. Author of the plugin
+#: veluno.php:9
+#: includes/class-veluno-privacy.php:41
+#: includes/class-veluno-settings.php:53
+#: includes/class-veluno-settings.php:54
+#: includes/class-veluno-settings.php:267
+msgid "Veluno"
+msgstr ""
+
+#: includes/class-veluno-embed.php:137
+msgid "Veluno: this website is not connected yet. Connect it under Settings → Veluno. Only administrators see this note."
+msgstr ""
+
+#: includes/class-veluno-embed.php:150
+#: blocks/booking/index.js:91
+#: blocks/booking/index.js:158
+msgid "Book an appointment"
+msgstr ""
+
+#: includes/class-veluno-embed.php:173
+msgid "Close"
+msgstr ""
+
+#: includes/class-veluno-privacy.php:36
+msgid "This plugin shows the online booking of Veluno on your pages in a frame that is loaded from veluno.app. Tell your visitors about it; the following text is a suggestion that you should check and adapt."
+msgstr ""
+
+#: includes/class-veluno-privacy.php:37
+msgid "Suggested text:"
+msgstr ""
+
+#: includes/class-veluno-privacy.php:38
+msgid "For booking appointments online we use the service Veluno (https://veluno.app). The booking is shown in a frame that your browser loads from veluno.app as soon as it comes into view; where we show a button instead, the frame is loaded only after you click the button. When the frame is loaded, Veluno receives your IP address, the address of the page you are on and technical data of your browser. No cookie is set while you choose an offer, a day and a time. Only when you go on to enter your details does Veluno set a cookie that is technically necessary for the booking form. The details you enter (such as name, email address and what you book) are processed by Veluno on our behalf in order to make and manage your booking. Further information: https://veluno.app/data-protection"
+msgstr ""
+
+#: includes/class-veluno-settings.php:72
+msgid "Settings"
+msgstr ""
+
+#: includes/class-veluno-settings.php:109
+msgid "The colour must have the form #RRGGBB, for example #C9391F. The colour was not changed."
+msgstr ""
+
+#: includes/class-veluno-settings.php:129
+#: includes/class-veluno-settings.php:287
+msgid "The website and its admin are served from different addresses. Veluno can only connect when both use the same address."
+msgstr ""
+
+#: includes/class-veluno-settings.php:187
+#: includes/class-veluno-settings.php:232
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-veluno-settings.php:203
+msgid "The answer from Veluno does not belong to your last click on \"Connect to Veluno\", or it came too late. Nothing was changed; please connect again."
+msgstr ""
+
+#: includes/class-veluno-settings.php:208
+msgid "This website is now connected to Veluno."
+msgstr ""
+
+#: includes/class-veluno-settings.php:221
+msgid "The connection is removed. Blocks and shortcodes show nothing until you connect again."
+msgstr ""
+
+#: includes/class-veluno-settings.php:284
+msgid "Show the online booking of your Veluno account on this website. Connecting takes one click: you confirm in Veluno that this website may show your booking, and come straight back here."
+msgstr ""
+
+#: includes/class-veluno-settings.php:295
+msgid "Connect to Veluno"
+msgstr ""
+
+#. translators: 1: address of this website, 2: address of the Veluno server.
+#: includes/class-veluno-settings.php:302
+#, php-format
+msgid "Your browser opens %2$s and passes on the address of this website (%1$s). Nothing else is sent."
+msgstr ""
+
+#. translators: %s: link to veluno.app.
+#: includes/class-veluno-settings.php:310
+#, php-format
+msgid "No Veluno account yet? Create one for free at %s."
+msgstr ""
+
+#: includes/class-veluno-settings.php:325
+msgid "Connection"
+msgstr ""
+
+#. translators: %s: name of the provider in Veluno.
+#: includes/class-veluno-settings.php:332
+#, php-format
+msgid "Connected to %s."
+msgstr ""
+
+#: includes/class-veluno-settings.php:339
+msgid "Veluno does not know the connected provider any more. Disconnect and connect again."
+msgstr ""
+
+#: includes/class-veluno-settings.php:341
+msgid "Connected, but Veluno did not answer just now. The booking on your pages is not affected; the list of offers will be read again in a minute."
+msgstr ""
+
+#: includes/class-veluno-settings.php:346
+msgid "Your Veluno plan does not include embedding. Until you change the plan, your pages show a button that leads to your booking page at Veluno instead of the booking itself."
+msgstr ""
+
+#: includes/class-veluno-settings.php:347
+msgid "View plans"
+msgstr ""
+
+#: includes/class-veluno-settings.php:352
+msgid "Offers"
+msgstr ""
+
+#: includes/class-veluno-settings.php:355
+msgid "No offer can be booked at the moment. Publish an offer in Veluno, and it appears here within a few minutes."
+msgstr ""
+
+#: includes/class-veluno-settings.php:357
+msgid "Add the block \"Veluno Booking\" to a page, or use a shortcode. Without an offer the booking starts with the choice of all offers."
+msgstr ""
+
+#: includes/class-veluno-settings.php:359
+#: blocks/booking/index.js:147
+msgid "Offer"
+msgstr ""
+
+#: includes/class-veluno-settings.php:360
+msgid "Shortcode"
+msgstr ""
+
+#: includes/class-veluno-settings.php:362
+#: blocks/booking/index.js:92
+#: blocks/booking/index.js:185
+msgid "All offers"
+msgstr ""
+
+#: includes/class-veluno-settings.php:370
+msgid "As a button that opens the booking over the page: <code>[veluno modus=\"knopf\" text=\"Book now\"]</code>. With its own colour: <code>[veluno farbe=\"#C9391F\"]</code>."
+msgstr ""
+
+#: includes/class-veluno-settings.php:376
+msgid "Default colour"
+msgstr ""
+
+#: includes/class-veluno-settings.php:379
+msgid "Accent colour of the booking and the button, as #RRGGBB. Leave empty for the colour of Veluno."
+msgstr ""
+
+#: includes/class-veluno-settings.php:381
+msgid "Save colour"
+msgstr ""
+
+#: includes/class-veluno-settings.php:384
+#: includes/class-veluno-settings.php:389
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-veluno-settings.php:385
+msgid "Removes the connection and all settings of this plugin from WordPress. Blocks and shortcodes then show nothing. In Veluno this website stays on the list of allowed websites until you remove it there under \"Embed\"."
+msgstr ""
+
+#: blocks/booking/index.js:100
+msgid "Chosen offer (not bookable at the moment)"
+msgstr ""
+
+#: blocks/booking/index.js:113
+msgid "This website is not connected to Veluno yet."
+msgstr ""
+
+#: blocks/booking/index.js:115
+msgid "Connect under Settings → Veluno"
+msgstr ""
+
+#: blocks/booking/index.js:117
+msgid "This website is not connected to Veluno yet. An administrator can connect it under Settings → Veluno."
+msgstr ""
+
+#: blocks/booking/index.js:121
+msgid "Veluno does not know the connected provider any more. An administrator can connect again under Settings → Veluno."
+msgstr ""
+
+#: blocks/booking/index.js:123
+msgid "The list of offers could not be read just now. The block works all the same."
+msgstr ""
+
+#: blocks/booking/index.js:125
+msgid "Your Veluno plan does not include embedding: visitors see a button that leads to your booking page at Veluno."
+msgstr ""
+
+#: blocks/booking/index.js:133
+msgid "Booking"
+msgstr ""
+
+#: blocks/booking/index.js:135
+msgid "Display"
+msgstr ""
+
+#: blocks/booking/index.js:138
+msgid "Embedded in the page"
+msgstr ""
+
+#: blocks/booking/index.js:139
+msgid "Button that opens the booking"
+msgstr ""
+
+#: blocks/booking/index.js:156
+msgid "Text on the button"
+msgstr ""
+
+#: blocks/booking/index.js:156
+msgid "Title of the frame (for screen readers)"
+msgstr ""
+
+#: blocks/booking/index.js:168
+msgid "Accent colour"
+msgstr ""
+
+#: blocks/booking/index.js:169
+msgid "Without a choice the default colour from Settings → Veluno applies."
+msgstr ""
+
+#: blocks/booking/index.js:185
+msgid "Chosen offer"
+msgstr ""
+
+#: blocks/booking/index.js:228
+msgid "The booking appears here on the published page."
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block title"
+msgid "Veluno Booking"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block description"
+msgid "Shows the online booking of your Veluno account: embedded in the page or behind a button."
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "booking"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "appointment"
+msgstr ""
+
+#: blocks/booking/block.json
+msgctxt "block keyword"
+msgid "calendar"
+msgstr ""

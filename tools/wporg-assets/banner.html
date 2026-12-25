@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<style>
+    @font-face { font-family: 'Gabarito'; src: url('fonts/gabarito-latin.woff2') format('woff2'); font-weight: 400 900; }
+    @font-face { font-family: 'DM Sans'; src: url('fonts/dm-sans-latin.woff2') format('woff2'); font-weight: 100 1000; }
+    * { box-sizing: border-box; margin: 0; }
+    body { width: 772px; height: 250px; overflow: hidden; background: #F4EFEB; color: #231815; font-family: 'DM Sans', sans-serif; display: flex; align-items: center; gap: 36px; padding: 0 48px; }
+    .text { flex: 1; }
+    .brand { display: flex; align-items: center; gap: 12px; font: 800 30px 'Gabarito', sans-serif; letter-spacing: -0.01em; }
+    .brand img { width: 40px; height: 40px; }
+    h1 { margin-top: 18px; font: 800 38px/1.05 'Gabarito', sans-serif; letter-spacing: -0.02em; }
+    p { margin-top: 10px; font-size: 17px; color: #66564F; }
+    .ticket { width: 232px; padding: 18px 20px; border-radius: 18px; background: #fff; box-shadow: 0 10px 30px rgba(35, 24, 21, .12); transform: rotate(3deg); }
+    .ticket small { display: block; font-size: 12px; color: #66564F; text-transform: uppercase; letter-spacing: .08em; }
+    .ticket strong { display: block; margin-top: 4px; font: 800 20px 'Gabarito', sans-serif; }
+    .chips { display: flex; gap: 8px; margin-top: 14px; }
+    .chips span { flex: 1; padding: 8px 0; border-radius: 12px; background: #E8DDD7; text-align: center; font-weight: 700; font-size: 14px; }
+    .chips .on { background: #C9391F; color: #fff; }
+    .go { margin-top: 14px; padding: 10px 0; border-radius: 999px; background: #231815; color: #fff; text-align: center; font-weight: 700; font-size: 14px; }
+</style>
+<div class="text">
+    <div class="brand"><img src="icon.svg" alt="">veluno</div>
+    <h1>Online-Terminbuchung für WordPress</h1>
+    <p>Als Block oder Shortcode. Mit einem Klick verbunden.</p>
+</div>
+<div class="ticket">
+    <small>Dienstag, 12. Januar</small>
+    <strong>Yoga am Morgen</strong>
+    <div class="chips"><span>09:00</span><span class="on">10:00</span><span>11:00</span></div>
+    <div class="go">Termin buchen</div>
+</div>
+</html>

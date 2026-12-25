@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "veluno/booking",
+	"version": "1.0.0",
+	"title": "Veluno Booking",
+	"category": "embed",
+	"icon": "calendar-alt",
+	"description": "Shows the online booking of your Veluno account: embedded in the page or behind a button.",
+	"keywords": [ "booking", "appointment", "calendar" ],
+	"textdomain": "veluno",
+	"attributes": {
+		"mode": {
+			"type": "string",
+			"enum": [ "frame", "button" ],
+			"default": "frame"
+		},
+		"offer": {
+			"type": "string",
+			"default": ""
+		},
+		"color": {
+			"type": "string",
+			"default": ""
+		},
+		"text": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js"
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="56" fill="#C9391F"/>
+  <!-- a ticket with two notches and a check mark -->
+  <path fill="#F4EFEB" d="M58 76h140a14 14 0 0 1 14 14v22a16 16 0 0 0 0 32v22a14 14 0 0 1-14 14H58a14 14 0 0 1-14-14v-22a16 16 0 0 0 0-32V90a14 14 0 0 1 14-14z"/>
+  <path fill="none" stroke="#C9391F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M98 130l20 20 40-44"/>
+</svg>
